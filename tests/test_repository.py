@@ -26,10 +26,10 @@ class RepositoryTests(unittest.TestCase):
         self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup);self.root=Path(self.tmp.name)
     def test_full_static_contract(self):
         r=validate_distributions.validate();self.assertEqual(r['status'],'PASS',r['errors'])
-        self.assertEqual(r['profiles'],3);self.assertEqual(r['canonical_skills'],24)
-        self.assertEqual(r['installed_skill_copies'],28)
+        self.assertEqual(r['profiles'],3);self.assertEqual(r['canonical_skills'],25)
+        self.assertEqual(r['installed_skill_copies'],31)
     def test_all_shared_copies_identical(self):
-        self.assertEqual(build.synchronize()['profile_copies'],6)
+        self.assertEqual(build.synchronize()['profile_copies'],9)
     def test_install_plan_is_native_and_non_forcing(self):
         r=install_profile.plan('software-engineer','software-context-a')
         self.assertEqual(r['command'][1:3],['profile','install'])

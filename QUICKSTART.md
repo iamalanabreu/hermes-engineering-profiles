@@ -67,6 +67,18 @@ Depois de revisar a proposta, repita acrescentando `--apply`. O gerador cria doc
 de contexto, não um SaaS executável. Para projeto existente, use `adopt-plan` e revise o
 plano antes de `adopt-apply`; exemplos completos em [CONTEXT-STRATEGY](docs/CONTEXT-STRATEGY.md).
 
+## 4b. Anexar uma camada opcional de LLM Wiki (Second Brain)
+
+Para acoplar uma wiki portável em Markdown/Obsidian a qualquer profile (existente ou novo):
+
+```sh
+python3 scripts/setup_wiki_layer.py --mode init --profile software-lab --wiki-path /caminho/da/wiki --git-init
+python3 scripts/audit_wiki.py /caminho/da/wiki
+```
+
+O comando `setup_wiki_layer.py` roda em preview por padrão e executa somente com `--apply`.
+Detalhes completos de restore, migração e Intake em [WIKI-LAYER](docs/WIKI-LAYER.md).
+
 ## 5. Atualizar sem apagar personalizações
 
 Atualize conscientemente o checkout de origem, revise mudanças e execute:

@@ -99,7 +99,9 @@ When a COG or Obsidian vault is in use, the vault is a **third** store with a
 different job: long-form narrative, decisions, and runbooks meant for human
 reading and git history. It is not a substitute for either of the above.
 
-- Vault path comes from `COG_VAULT_PATH`. Do not search the disk for vaults.
+- For the portable Karpathy LLM Wiki pattern (`WIKI_PATH` / `OBSIDIAN_VAULT_PATH`),
+  see [WIKI-LAYER](WIKI-LAYER.md) and the `llm-wiki-ops` shared skill.
+- When using COG, the vault path comes from `COG_VAULT_PATH`. Do not search the disk for vaults.
 - The shared safe vault (`COG_GLOBAL_SAFE_PATH`) is read-only.
 - Vault notes may be linked from a bank entry, but the bank entry must not depend
   on the vault being mounted.

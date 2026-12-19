@@ -1,0 +1,5 @@
+interface:
+  display_name: LLM Wiki Ops
+  short_description: Karpathy LLM Wiki second-brain governance and audit rules
+policy:
+  allow_implicit_invocation: true

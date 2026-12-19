@@ -12,6 +12,7 @@ distribution_owned:
 - distribution.yaml
 - skills/agent-folder-architect
 - skills/project-context-architect
+- skills/llm-wiki-ops
 - skills/dso-infrastructure-change
 - skills/dso-kubernetes-gitops
 - skills/dso-cloud-security
